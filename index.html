@@ -58,6 +58,13 @@
     <link rel="stylesheet" href="animation.css" />
     <link rel="stylesheet" href="perMoviecopy.css" />
     <link rel="stylesheet" href="PHILhome.css" />
+
+
+        <link rel="stylesheet" href="movie-search.css">
+    <script defer src="movie-search.js"></script>
+
+
+
   </head>
   <body>
     <!-- main from ivan starts here-->
@@ -461,6 +468,35 @@
         </div>
       </div>
 
+
+<!-- added search movie section using omdb api     -->
+<section id="ms-container">
+    <h2 id="ms-title">Looking for movies beyond this website’s reviews?</h2>
+
+    <div class="ms-search-bar">
+        <input type="text" id="ms-input" placeholder="Enter movie title">
+        <button id="ms-button">Search</button>
+    </div>
+
+    <div id="ms-result" class="ms-card">
+        <img id="ms-poster" src="" alt="Movie Poster">
+        
+        <div class="ms-info">
+            <h3 id="ms-movie-title"></h3>
+            <p><strong>Released:</strong> <span id="ms-released"></span></p>
+            <p><strong>Genre:</strong> <span id="ms-genre"></span></p>
+            <p><strong>Actors:</strong> <span id="ms-actors"></span></p>
+            <br>
+            <p><strong>Plot:</strong> <span id="ms-plot"></span></p>
+            <br>
+            <p><strong>Ratings:</strong> <span id="ms-ratings"></span></p>
+        </div>
+    </div>
+
+</section>
+<br><br>
+
+
       <!-- footer starts here -->
       <div class="footer-container">
         <div class="footer-top">
@@ -515,6 +551,7 @@
             </div>
           </div>
         </div>
+        
 
         <div class="footer-info">
           Content © 2024 PHILikula. Some rights reserved. Linked content remains
@@ -523,8 +560,13 @@
       </div>
 
       <!-- footer ends here -->
+       
     </div>
     <script src="script.js"></script>
     <script src="burger.js"></script>
+
+
+
+
   </body>
 </html>
