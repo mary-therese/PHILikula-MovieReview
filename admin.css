@@ -42,12 +42,17 @@ h3 {
   color: #f3f3e0;
 }
 .logout-btn {
-  float: right;
+  float:inline-end;
   background: #dc3545;
   color: #fff;
-  padding: 5px 10px;
+  font-weight: bold;
+  font-size: large;
+  padding: 8px 10px;
   text-decoration: none;
+  margin-top: 5%;
   border-radius: 5px;
+  width: 15%;
+  text-align: center;
 }
 .logout-btn:hover {
   background: #b52a36;
@@ -57,10 +62,11 @@ h3 {
   background: #f3f3e0;
 } */
 #movie_id {
-  background: #f3f3e0;
-  font-size:larger;
+  background: #f9f9f9;
+  font-size:medium;
   margin-top: 5%;
   margin-bottom: 5%;
+  width: 64%;
 }
 select {
   padding: 8px;
@@ -81,8 +87,8 @@ select {
   border-radius: 50px;
 }
 .tablink:hover {
-  background-color: #f3f3e0;
-  color: #000000;
+  background-color: #1b1b1b;
+  /* color: #000000; */
   transition: 0.3s;
 }
 .tablink.active {
@@ -107,7 +113,7 @@ select {
 
 /* HEADER */
 .reviews-table th {
-  background: #b8001f;
+  background: #1b1b1b;
   color: #fff;
   padding: 12px;
   text-align: left;
@@ -117,20 +123,32 @@ select {
 /* CELLS */
 .reviews-table td {
   padding: 10px;
-  border-bottom: 1px solid #ddd;
+
   vertical-align: top;
-  max-width: 400px;
 }
 
-#review-text {
+/* REVIEW TEXT WITH ELLIPSIS - FIXED */
+.reviews-table td.review-text {
   max-width: 350px;
-  white-space: pre-wrap;
   word-wrap: break-word;
+  white-space: normal;
+}
+
+.review-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.5em;
+  max-height: 5.6em; /* 3 lines × 1.5em */
+    border-bottom: 1px solid #ddd;
+    vertical-align: top; 
 }
 
 /* ROW STRIPING */
 .reviews-table tr:nth-child(even) {
-  background: #fafafa;
+  background: #f9f9f9;
 }
 
 /* ROW HOVER */
@@ -151,14 +169,21 @@ select {
 
 /* ACTION BUTTONS */
 .actions-cell {
-  display: flex;
-  gap: 8px;
+vertical-align: top;         /* align buttons to top of cell */
+  white-space: nowrap; 
 }
 
+.action-cellAud {
+/* display: flex;
+flex-direction: row;
+gap: 8px; */
+
+}
 .btn-edit,
 .btn-delete {
   padding: 6px 12px;
   font-size: 14px;
+  font-weight: bold;
   border: none;
   cursor: pointer;
   border-radius: 4px;
@@ -186,6 +211,7 @@ select {
 
 
 
+
 form input[type="text"],
 form input[type="url"],
 form select,
@@ -194,6 +220,7 @@ form textarea {
   padding: 8px;
   margin: 5px 0 10px 0;
   border-radius: 5px;
+  font-size: medium;
   border: 1px solid #ccc;
 }
 form textarea {

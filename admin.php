@@ -118,7 +118,7 @@ $audience_result = $audience_stmt->get_result();
 
             <!-- Top Critic Tab -->
             <div id="critics" class="tabcontent" style="display:block;">
-                <h2>Top Critic Reviews</h2>
+                <!-- <h2>Top Critic Reviews</h2> -->
                 <table class="reviews-table">
                     <thead>
                         <tr>
@@ -135,7 +135,7 @@ $audience_result = $audience_stmt->get_result();
                             <tr>
                                 <td><?= htmlspecialchars($row['critic_name']) ?></td>
                                 <td><?= htmlspecialchars($row['editorial_company']) ?></td>
-                                <td><?= htmlspecialchars($row['review_text']) ?></td>
+                                <td class="review-text"><?= htmlspecialchars($row['review_text']) ?></td>
                                 <td>
                                     <a href="<?= htmlspecialchars($row['review_link']) ?>" target="_blank"
                                         class="link-btn">Visit</a>
@@ -203,7 +203,7 @@ $audience_result = $audience_stmt->get_result();
 
             <!-- Audience Tab -->
             <div id="audience" class="tabcontent">
-                <h2>Audience Reviews</h2>
+                <!-- <h2>Audience Reviews</h2> -->
                   <table class="reviews-table">
         <thead>
             <tr>
@@ -218,8 +218,8 @@ $audience_result = $audience_stmt->get_result();
                 <tr>
                     <td><?= htmlspecialchars($row['audience_name']) ?></td>
                     <td><?= htmlspecialchars($row['rating']) ?></td>
-                    <td><?= htmlspecialchars($row['review_text']) ?></td>
-                    <td class="actions-cell">
+                    <td class="review-text"><?= htmlspecialchars($row['review_text']) ?></td>
+                    <td class="actions-cell" id="action-cellAud" >
                         <button class="btn-edit" onclick="openAudienceEdit(this)"
                             data-id="<?= $row['id'] ?>"
                             data-name="<?= htmlspecialchars($row['audience_name'], ENT_QUOTES) ?>"
