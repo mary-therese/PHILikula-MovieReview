@@ -275,7 +275,7 @@ form button:hover {
   width: 30% !important;
   height: auto !important;
   /* max-width: 90%; */
-  position: relatfixeive;
+  position: relative;
 }
 .modal-content h3 {
   margin-top: 0;

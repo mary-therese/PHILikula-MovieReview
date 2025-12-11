@@ -1,5 +1,10 @@
 <?php
 session_start();
+
+header("Cache-Control: no-cache, no-store, must-revalidate, max-age=0");
+header("Pragma: no-cache"); 
+header("Expires: 0"); 
+
 if (!isset($_SESSION["admin_logged_in"])) {
     header("Location: login.php");
     exit();
@@ -110,7 +115,7 @@ $audience_result = $audience_stmt->get_result();
                 </form>
             </div>
 
-            <!-- Tabs -->
+
             <div class="tabs">
                 <button class="tablink active" onclick="openTab(event,'critics')">Top Critic Reviews</button>
                 <button class="tablink" onclick="openTab(event,'audience')">Audience Reviews</button>
@@ -304,7 +309,7 @@ $audience_result = $audience_stmt->get_result();
     evt.currentTarget.className += " active";
 }
 
-// Critic Edit - FIXED
+
 function openCriticEdit(btn) {
     document.getElementById('critic_edit_id').value = btn.dataset.id;
     document.getElementById('critic_edit_name').value = btn.dataset.name;
@@ -318,7 +323,7 @@ function openCriticEdit(btn) {
     modal.style.opacity = '1';
 }
 
-// Audience Edit - FIXED
+
 function openAudienceEdit(btn) {
     document.getElementById('audience_edit_id').value = btn.dataset.id;
     document.getElementById('audience_edit_name').value = btn.dataset.name;
@@ -335,12 +340,19 @@ function closeModal(modalId) {
     document.getElementById(modalId).style.display = 'none';
 }
 
-// Close modal on clicking outside
+// Close modal outside clic
 window.onclick = function (event) {
     if (event.target.classList.contains('modal')) {
         event.target.style.display = 'none';
     }
 }
+
+//force reload when clicking back
+window.addEventListener('pageshow', function(event) {
+    if (event.persisted) {
+        window.location.reload();
+    }
+});
 
     </script>
 

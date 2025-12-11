@@ -1,18 +1,24 @@
 <?php
 session_start();
-
-// Hardcoded credentials
-$admin_user = "admin";
-$admin_pass = "admin123";
+require "db.php";
 
 $error = "";
 
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
+
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    if ($username === $admin_user && $password === $admin_pass) {
+    // Fetch admin from database
+    $stmt = $conn->prepare("SELECT * FROM admins WHERE username = ? AND password = ? LIMIT 1");
+    $stmt->bind_param("ss", $username, $password);
+    $stmt->execute();
+    $result = $stmt->get_result();
+
+    if ($result && $result->num_rows === 1) {
         $_SESSION["admin_logged_in"] = true;
+        $_SESSION["admin_username"] = $username;
+
         header("Location: admin.php");
         exit();
     } else {
@@ -20,6 +26,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     }
 }
 ?>
+
 
 <!DOCTYPE html>
 <html lang="en">
@@ -40,12 +47,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         .login-container {
             background: #1b1b1b;
             padding: 30px;
-            padding-left: 40px ;
-            padding-right: 40px ;
+            padding-left: 40px;
+            padding-right: 40px;
             border-radius: 8px;
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
             width: 350px;
-            
+
         }
 
         h2 {
@@ -86,6 +93,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             color: red;
             text-align: center;
         }
+
+        #errorMessage {
+            opacity: 1;
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
     </style>
 </head>
 
@@ -97,9 +110,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
             <input type="password" name="password" placeholder="Password" required>
             <button type="submit">Login</button>
         </form>
-        <?php if ($error)
-            echo "<p class='error'>$error</p>"; ?>
+        <?php if ($error): ?>
+            <p class="error" id="errorMessage"><?= $error ?></p>
+        <?php endif; ?>
+
     </div>
+
+    <script>
+        const err = document.getElementById("errorMessage");
+        if (err) {
+            setTimeout(() => {
+                err.classList.add("fade-out");
+                setTimeout(() => err.remove(), 1000);
+            }, 1000);
+        }
+    </script>
+
 </body>
 
 </html>

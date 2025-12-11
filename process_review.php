@@ -6,7 +6,8 @@ if (!isset($_SESSION["admin_logged_in"])) {
 }
 include 'db.php';
 
-$type = $_REQUEST['type']; // critic or audience
+//critic or audience
+$type = $_REQUEST['type']; 
 $action = $_REQUEST['action'];
 
 $movie_id = intval($_REQUEST['movie_id']);
