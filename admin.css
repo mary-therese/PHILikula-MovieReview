@@ -20,17 +20,19 @@ body {
 
 .first-container {
   width: 100%;
-  background: #000000;
+  background: #131313;
   padding: 10px 0;
 
 }
 
 .container {
-  width: 65%;
+  width: 75%;
   /* max-width: 1200px; */
   margin: 20px auto;
+  /* padding-left: 10%;
+  padding-right: 10%; */
   background: #000000;
-  padding: 20px;
+  padding: 5%;
   border-radius: 8px;
   box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 
@@ -39,7 +41,8 @@ h1,
 h2,
 h3 {
   margin-bottom: 15px;
-  color: #f3f3e0;
+  color: #fff;
+  font-size:40px;
 }
 .logout-btn {
   float:inline-end;
@@ -47,7 +50,7 @@ h3 {
   color: #fff;
   font-weight: bold;
   font-size: large;
-  padding: 8px 10px;
+  padding: 10px 10px;
   text-decoration: none;
   margin-top: 5%;
   border-radius: 5px;
@@ -63,7 +66,9 @@ h3 {
 } */
 #movie_id {
   background: #f9f9f9;
+  background: #000000;
   font-size:medium;
+  color: #fff;
   margin-top: 5%;
   margin-bottom: 5%;
   width: 64%;
@@ -77,7 +82,7 @@ select {
 }
 .tablink {
   padding: 10px 40px;
-  font-size: 24px;
+  font-size: 15px;
   font-weight: bold;
   background-color: #0000;
   color: #f3f3e0;
@@ -93,11 +98,12 @@ select {
 }
 .tablink.active {
   background-color: #000000;
-  color: #f3f3e0;
-  border: 1px solid #f3f3e0;
+  color: #fff;
+  border: 1px solid #fff;
 }
 .tabcontent {
   display: none;
+  font-size:xx-large;
 }
 
 /* TABLE BASE */
@@ -191,12 +197,13 @@ gap: 8px; */
 
 /* EDIT BUTTON */
 .btn-edit {
-  background: #007bff;
+  background: #303030;
   color: white;
+  margin-right: 3%;
 }
 
 .btn-edit:hover {
-  background: #005fc7;
+  background: #1b1b1b;
 }
 
 /* DELETE BUTTON */
@@ -210,33 +217,40 @@ gap: 8px; */
 }
 
 
-
+.modal-pop{
+  background: #303030;
+  color: #303030;
+}
 
 form input[type="text"],
 form input[type="url"],
 form select,
 form textarea {
   width: 100%;
-  padding: 8px;
+  padding: 15px;
   margin: 5px 0 10px 0;
   border-radius: 5px;
   font-size: medium;
   border: 1px solid #ccc;
+  background-color: #000000;
+  color: #fff;
 }
 form textarea {
-  height: 80px;
+  height: 240px;
   resize: vertical;
 }
 form button {
-  background: #28a745;
+  background: #b52d2a;
   color: white;
   padding: 10px 20px;
   border: none;
+  margin-top: 2%;
+  font-weight: bold;
   border-radius: 5px;
   cursor: pointer;
 }
 form button:hover {
-  background: #218838;
+  background: #8c2220;
 }
 
 /* Modals */
@@ -247,21 +261,25 @@ form button:hover {
   left: 0;
   top: 0;
   width: 100%;
-  height: 100%;
+  height: 100%!important;
   overflow: auto;
-  background-color: rgba(0, 0, 0, 0.5);
+  
+  background-color: rgba(48, 48, 48, 0.5)!important;
 }
 .modal-content {
-  background: #fff;
-  margin: 10% auto;
-  padding: 20px;
+  /* background: #f9f9f9!important; */
+  background: #000000!important;
+  margin: 2% auto;
+  padding: 50px !important;
   border-radius: 8px;
-  width: 500px;
-  max-width: 90%;
-  position: relative;
+  width: 30% !important;
+  height: auto !important;
+  /* max-width: 90%; */
+  position: relatfixeive;
 }
 .modal-content h3 {
   margin-top: 0;
+  color: #fff;
 }
 .close {
   position: absolute;
@@ -270,7 +288,18 @@ form button:hover {
   font-size: 25px;
   font-weight: bold;
   cursor: pointer;
+  color: #fff;
 }
 .close:hover {
   color: #dc3545;
+}
+
+.inputNew{
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+
+}
+.addName{
+  width: 30px;
 }

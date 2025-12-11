@@ -29,8 +29,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <title>Admin Login</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background: #f4f4f4;
+            font-family: Helvetica, sans-serif;
+            background: #000000ff;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -38,21 +38,26 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         .login-container {
-            background: #fff;
+            background: #1b1b1b;
             padding: 30px;
+            padding-left: 40px ;
+            padding-right: 40px ;
             border-radius: 8px;
             box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
             width: 350px;
+            
         }
 
         h2 {
             text-align: center;
             margin-bottom: 20px;
+            color: #f3f3e0;
+            font-size: 30px !important;
         }
 
         input[type=text],
         input[type=password] {
-            width: 100%;
+            width: 90%;
             padding: 10px;
             margin: 10px 0;
             border-radius: 5px;
@@ -60,18 +65,21 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         }
 
         button {
-            width: 100%;
+            width: 96%;
             padding: 10px;
             border: none;
             border-radius: 5px;
-            background: #007BFF;
+            background: #dc3545;
             color: white;
             font-size: 16px;
             cursor: pointer;
+            margin-top: 20px;
+            margin-bottom: 40px;
+            font-weight: bold;
         }
 
         button:hover {
-            background: #0056b3;
+            background: #b52a36;
         }
 
         .error {

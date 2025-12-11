@@ -95,7 +95,7 @@ $audience_result = $audience_stmt->get_result();
     <div class="first-container">
         <div class="container">
             <h1>Admin Dashboard - Manage Reviews</h1>
-            <a href="logout.php" class="logout-btn">Logout</a>
+            <a href="logout.php" class="logout-btn">LOG OUT</a>
 
             <div class="movie-select">
                 <form method="GET" action="">
@@ -175,10 +175,12 @@ $audience_result = $audience_stmt->get_result();
                             <input type="hidden" name="type" value="critic">
                             <input type="hidden" name="id" id="critic_edit_id">
                             <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
-                            <input type="text" name="critic_name" id="critic_edit_name" placeholder="Critic Name"
+                            <div class="">
+                            <input type="text" name="critic_name" class="addName" id="critic_edit_name" placeholder="Critic Name"
                                 required>
                             <input type="text" name="editorial_company" id="critic_edit_company"
                                 placeholder="Editorial Company">
+                            </div>
                             <textarea name="review_text" id="critic_edit_text" placeholder="Review Text"
                                 required></textarea>
                             <input type="url" name="review_link" id="critic_edit_link" placeholder="Review Link">
@@ -188,13 +190,15 @@ $audience_result = $audience_stmt->get_result();
                 </div>
 
 
-
+                <br>
                 <h3>Add New Critic Review</h3>
-                <form method="POST" action="process_review.php">
+                <form method="POST" action="process_review.php" >
                     <input type="hidden" name="type" value="critic">
                     <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
+                    <div class="inputNew">
                     <input type="text" name="critic_name" placeholder="Critic Name" required>
                     <input type="text" name="editorial_company" placeholder="Editorial Company">
+                    </div>
                     <textarea name="review_text" placeholder="Review Text" required></textarea>
                     <input type="url" name="review_link" placeholder="Review Link">
                     <button type="submit" name="action" value="add">Add Review</button>
@@ -263,11 +267,12 @@ $audience_result = $audience_stmt->get_result();
                 </div>
 
 
-
+<br>
                 <h3>Add New Audience Review</h3>
                 <form method="POST" action="process_review.php">
                     <input type="hidden" name="type" value="audience">
                     <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
+                    <div class="inputNew">
                     <input type="text" name="audience_name" placeholder="Audience Name" required>
                     <select name="rating" required>
                         <option value="">Rating</option>
@@ -277,6 +282,7 @@ $audience_result = $audience_stmt->get_result();
                         <option value="4">4 Stars</option>
                         <option value="5">5 Stars</option>
                     </select>
+                    </div>
                     <textarea name="review_text" placeholder="Review Text" required></textarea>
                     <button type="submit" name="action" value="add">Add Review</button>
                 </form>
