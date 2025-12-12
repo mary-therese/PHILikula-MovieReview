@@ -19,6 +19,7 @@ body {
 }
 
 .first-container {
+  margin: auto;
   width: 100%;
   background: #131313;
   padding: 10px 0;
@@ -42,7 +43,7 @@ h2,
 h3 {
   margin-bottom: 15px;
   color: #fff;
-  font-size:40px;
+  font-size: 2rem ;
 }
 .logout-btn {
   float:inline-end;
@@ -50,10 +51,10 @@ h3 {
   color: #fff;
   font-weight: bold;
   font-size: large;
-  padding: 10px 10px;
+  padding: 7px 10px;
   text-decoration: none;
   margin-top: 5%;
-  border-radius: 5px;
+  border-radius: 25px;
   width: 15%;
   text-align: center;
 }
@@ -62,7 +63,7 @@ h3 {
 }
 /* .movie-select {
   margin-bottom: 20px;
-  background: #f3f3e0;
+  background: #e0e0e0;
 } */
 #movie_id {
   background: #f9f9f9;
@@ -85,7 +86,7 @@ select {
   font-size: 15px;
   font-weight: bold;
   background-color: #0000;
-  color: #f3f3e0;
+  color: #e0e0e0;
   border: none;
   cursor: pointer;
   margin: 0 10px;
@@ -106,7 +107,6 @@ select {
   font-size:xx-large;
 }
 
-/* TABLE BASE */
 .reviews-table {
   width: 100%;
   border-collapse: collapse;
@@ -129,15 +129,16 @@ select {
 /* CELLS */
 .reviews-table td {
   padding: 10px;
-
+ color: #303030;
   vertical-align: top;
 }
 
-/* REVIEW TEXT WITH ELLIPSIS - FIXED */
+/* REVIEW TEXT WITH ELLIPSI - FIXED */
 .reviews-table td.review-text {
   max-width: 350px;
   word-wrap: break-word;
   white-space: normal;
+ 
 }
 
 .review-text {
@@ -147,22 +148,21 @@ select {
   overflow: hidden;
   text-overflow: ellipsis;
   line-height: 1.5em;
-  max-height: 5.6em; /* 3 lines × 1.5em */
+  max-height: 5.6em;
     border-bottom: 1px solid #ddd;
     vertical-align: top; 
+    
 }
 
-/* ROW STRIPING */
+/* ROW stripes*/
 .reviews-table tr:nth-child(even) {
   background: #f9f9f9;
 }
 
-/* ROW HOVER */
 .reviews-table tbody tr:hover {
   background: #f1f1f1;
 }
 
-/* LINK BUTTON */
 .link-btn {
   color: #b8001f;
   font-weight: 600;
@@ -173,9 +173,8 @@ select {
   text-decoration: underline;
 }
 
-/* ACTION BUTTONS */
 .actions-cell {
-vertical-align: top;         /* align buttons to top of cell */
+vertical-align: top;
   white-space: nowrap; 
 }
 
@@ -195,7 +194,6 @@ gap: 8px; */
   border-radius: 4px;
 }
 
-/* EDIT BUTTON */
 .btn-edit {
   background: #303030;
   color: white;
@@ -206,7 +204,6 @@ gap: 8px; */
   background: #1b1b1b;
 }
 
-/* DELETE BUTTON */
 .btn-delete {
   background: #d9534f;
   color: white;
@@ -236,7 +233,7 @@ form textarea {
   color: #fff;
 }
 form textarea {
-  height: 240px;
+  height: 120px;
   resize: vertical;
 }
 form button {
@@ -253,7 +250,6 @@ form button:hover {
   background: #8c2220;
 }
 
-/* Modals */
 .modal {
   display: none;
   position: fixed;
@@ -270,10 +266,10 @@ form button:hover {
   /* background: #f9f9f9!important; */
   background: #000000!important;
   margin: 2% auto;
-  padding: 50px !important;
+  padding: 50px ;
   border-radius: 8px;
-  width: 30% !important;
-  height: auto !important;
+  width: 40%;
+  height: auto ;
   /* max-width: 90%; */
   position: relative;
 }
@@ -302,4 +298,23 @@ form button:hover {
 }
 .addName{
   width: 30px;
+}
+
+.ikula {
+    color: #fabc3f;
+}
+
+.logo {
+    font-family: 'Inknut Antiqua', Helvetica !important;
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 0.00px;
+    line-height: normal;
+    margin-right: 20px;
+    margin-top: -20px;
+}
+
+.logo-container{
+  display: flex;
 }

@@ -18,7 +18,7 @@ body {
 }
 
 .page-title {
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 .slider-container {
   max-width: 414px;
@@ -97,7 +97,7 @@ body {
   width: 90%;
   font-family: Montserrat, var(--default-font-family);
   font-weight: 700;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 .slide-overview {
@@ -110,7 +110,7 @@ body {
   width: 90%;
   font-weight: 700;
   font-family: Montserrat, var(--default-font-family);
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 .movie-poster {
@@ -135,7 +135,7 @@ body {
   display: inline-block;
   background-color: #b8001f;
   font-family: Montserrat, var(--default-font-family);
-  color: #f3f3e0;
+  color: #e0e0e0;
   padding: 12px 24px;
   border-radius: 50px;
   text-decoration: none;
@@ -207,7 +207,7 @@ body {
   margin-top: 2%;
   margin-bottom: 1%;
   font-size: 1.2rem;
-  color: #f3f3e0;
+  color: #e0e0e0;
   font-family: Montserrat, var(--default-font-family);
 }
 .page-titleF {
@@ -218,7 +218,7 @@ body {
   left: 24% !important;
   padding: 10px;
   font-size: 1.2rem;
-  color: #f3f3e0;
+  color: #e0e0e0;
 
   font-family: Montserrat, var(--default-font-family);
 }
@@ -230,7 +230,7 @@ body {
   text-align: center;
   padding: 20px;
   cursor: pointer;
-  color: #f3f3e0;
+  color: #e0e0e0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -317,10 +317,11 @@ body {
   padding: 0 10px;
   width: 95%;
   margin-bottom: 10%;
+      
 }
 
 .movie-card {
-  background: #f3f3e0;
+  background: #e0e0e0;
   border-radius: 15px;
   padding: 8px;
   position: relative;
@@ -360,7 +361,7 @@ body {
 
 .read-review1 {
   background: #b8001f;
-  color: #f3f3e0;
+  color: #e0e0e0;
   text-decoration: none;
   padding: 5px 10px;
   border-radius: 50px;
@@ -381,11 +382,19 @@ body {
   transition: 0.3s;
 }
 
+
+.reco-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 @media (min-width: 768px) {
   .movie-grid {
     grid-template-columns: repeat(5, 1fr);
     max-width: 90%;
     gap: 25px;
+
   }
 
   .movie-title1 {
@@ -405,7 +414,7 @@ body {
     left: 42% !important;
     padding: 10px;
     font-size: 1.2rem;
-    color: #f3f3e0;
+    color: #e0e0e0;
     font-family: Montserrat, var(--default-font-family);
   }
 
@@ -416,7 +425,7 @@ body {
     text-align: center;
     padding: 20px;
     cursor: pointer;
-    color: #f3f3e0;
+    color: #e0e0e0;
     display: flex;
     align-items: center;
     justify-content: center;

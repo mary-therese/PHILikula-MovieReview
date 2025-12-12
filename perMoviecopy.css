@@ -63,14 +63,14 @@ body {
   font-size: 20px;
   font-weight: 700;
   line-height: 30px;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 .other-details {
   font-family: Montserrat, var(--default-font-family);
   font-size: 20px;
   font-weight: 700;
   line-height: 28px;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 .span-details {
@@ -78,7 +78,7 @@ body {
   font-size: 15px;
   font-weight: 700;
   line-height: 20px;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 /* experiment trailer overlay */
@@ -86,7 +86,7 @@ body {
   margin-top: 20px;
   padding: 10px 50px;
   background-color: #b8001f;
-  color: #f3f3e0;
+  color: #e0e0e0;
   border: none;
   border-radius: 50px;
   cursor: pointer;
@@ -182,7 +182,7 @@ body {
   flex-direction: column;
 }
 .top-crit {
-  color: #f3f3e0;
+  color: #e0e0e0;
   font-family: Inter, var(--default-font-family);
   font-size: 30px;
   font-weight: 700;
@@ -194,23 +194,23 @@ body {
   background-color: #4f75ff;
   width: 13%;
   height: 6px;
-  border-radius: 50px;
+  border-radius: 30px;
   margin-bottom: 40px;
   position: absolute;
   bottom: -13rem;
   left: 23.5rem;
 }
 .critic-content-container {
-  background-color: #f3f3e0;
+  background-color: #e0e0e0;
   display: flex;
   padding: 50px;
-  border-radius: 10px;
-  margin: 20px 0 20px 0;
-  gap: 20px;
+  border-radius: 30px ;
+  margin: 5% 0;
+  gap: 10%;
 }
 
 .critic-left-side {
-  width: 350px;
+  width: 300px;
 }
 .critic-right-side {
   flex: 1;
@@ -234,7 +234,7 @@ body {
   font-family: Montserrat, var(--default-font-family);
   font-size: 24px;
   font-weight: 400;
-  line-height: 29px;
+  line-height: 40px;
   text-align: justify;
 }
 
@@ -268,7 +268,7 @@ body {
 
 .audience-rev {
   margin-top: 100px;
-  color: #f3f3e0;
+  color: #e0e0e0;
   font-family: Inter, var(--default-font-family);
   font-size: 30px;
   font-weight: 700;
@@ -293,7 +293,7 @@ body {
   font-size: 24px;
   font-weight: bold;
   background-color: #0000;
-  color: #f3f3e0;
+  color: #e0e0e0;
   border: none;
   cursor: pointer;
   margin: 0 10px;
@@ -301,15 +301,15 @@ body {
 }
 
 .tab-button:hover {
-  background-color: #f3f3e0;
+  background-color: #e0e0e0;
   color: #000000;
   transition: 0.3s;
 }
 
 .tab-button.active {
   background-color: #000000;
-  color: #f3f3e0;
-  border: 1px solid #f3f3e0;
+  color: #e0e0e0;
+  border: 1px solid #e0e0e0;
 }
 
 /* Reviews content section */
@@ -328,7 +328,6 @@ body {
   width: 90%;
   height: auto;
   pointer-events: none;
-  /* transform: translateY(30px); */
 }
 
 .tab-content.active {
@@ -421,7 +420,11 @@ body {
     margin-right: 6px;
   }
 
-  .footer-container {
+  .ebas{
+    line-height: 29px;
+  }
+
+  /* .footer-container {
     height: 300px;
   }
 
@@ -463,7 +466,7 @@ body {
     gap: 25px;
     margin-top: 10px;
     margin-bottom: 10px;
-  }
+  } */
 
   .recommended-movies {
     border-radius: 0;
@@ -708,6 +711,7 @@ body {
   .critic-content-container {
     padding: 20px;
     flex-direction: column;
+    border-radius: 30px;
   }
   /* 13 */
   .critic-left-side {

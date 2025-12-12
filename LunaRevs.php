@@ -61,7 +61,7 @@
   <body>
     <!-- main from ivan starts here-->
     <div class="main-container">
-      <div class="head-container">
+<div class="head-container">
         <div class="head-top">
           <div class="logo-container" title="PHILIKULA">
             <div class="logo">
@@ -81,30 +81,26 @@
           </div>
 
           <div class="head-right" id="pasaway">
-            <div class="dropdown" tabindex="0" onclick="toggleMenu('genres')">
-              <div class="genres-button">GENRES</div>
-              <div class="dropdown-content" id="genres">
-                <a href="ActionMovies.html" title="ACTION">ACTION</a>
-                <a href="ComedyMovies.html" title="COMEDY">COMEDY</a>
-                <a href="DramaMovies.html" title="DRAMA">DRAMA</a>
-                <a href="HistoryMovies.html" title="HISTORY">HISTORY</a>
-                <a href="HorrorMovies.html" title="HORROR">HORROR</a>
-                <a href="RomanceMovies.html" title="ROMANCE">ROMANCE</a>
-              </div>
-            </div>
+            <div class="dropdown" tabindex="0" data-dropdown="genres">
+  <div class="genres-button">GENRES</div>
+  <div class="dropdown-content" id="genres">
+    <a href="ActionMovies.html" title="ACTION">ACTION</a>
+    <a href="ComedyMovies.html" title="COMEDY">COMEDY</a>
+    <a href="DramaMovies.html" title="DRAMA">DRAMA</a>
+    <a href="HistoryMovies.html" title="HISTORY">HISTORY</a>
+    <a href="HorrorMovies.html" title="HORROR">HORROR</a>
+    <a href="RomanceMovies.html" title="ROMANCE">ROMANCE</a>
+  </div>
+</div>
 
-            <div class="dropdown" tabindex="0" onclick="toggleMenu('movies')">
-              <div class="movies-button">MOVIES</div>
-              <div class="dropdown-content" id="movies">
-                <a href="all-reviews.html" title="ALL MOVIES">ALL MOVIES</a>
-                <a href="latest-reviews.html" title="LATEST MOVIES"
-                  >LATEST MOVIES</a
-                >
-                <a href="oldest-reviews.html" title="OLDEST MOVIES"
-                  >OLDEST MOVIES</a
-                >
-              </div>
-            </div>
+<div class="dropdown" tabindex="0" data-dropdown="movies">
+  <div class="movies-button">MOVIES</div>
+  <div class="dropdown-content" id="movies">
+    <a href="all-reviews.html" title="ALL MOVIES">ALL MOVIES</a>
+    <a href="latest-reviews.html" title="LATEST MOVIES">LATEST MOVIES</a>
+    <a href="oldest-reviews.html" title="OLDEST MOVIES">OLDEST MOVIES</a>
+  </div>
+</div>
 
             <a href="AboutUs.html" title="ABOUT">
               <div class="about-button">ABOUT</div>
@@ -132,31 +128,33 @@
               class="dropdown-button"
               onclick="toggleMenu('genres-dropdown')"
             >
-              <div class="genres-button">GENRES</div>
-              <div class="dropdown-content" id="genres-dropdown">
-                <a href="ActionMovies.html" title="ACTION">ACTION</a>
-                <a href="ComedyMovies.html" title="COMEDY">COMEDY</a>
-                <a href="DramaMovies.html" title="DRAMA">DRAMA</a>
-                <a href="HistoryMovies.html" title="HISTORY">HISTORY</a>
-                <a href="HorrorMovies.html" title="HORROR">HORROR</a>
-                <a href="RomanceMovies.html" title="ROMANCE">ROMANCE</a>
-              </div>
+              <!-- <div class="genres-button">GENRES</div> -->
+<div class="dropdown-button" data-dropdown="genres-dropdown">
+  <div class="genres-button">GENRES</div>
+  <div class="dropdown-content" id="genres-dropdown">
+    <a href="ActionMovies.html" title="ACTION">ACTION</a>
+    <a href="ComedyMovies.html" title="COMEDY">COMEDY</a>
+    <a href="DramaMovies.html" title="DRAMA">DRAMA</a>
+    <a href="HistoryMovies.html" title="HISTORY">HISTORY</a>
+    <a href="HorrorMovies.html" title="HORROR">HORROR</a>
+    <a href="RomanceMovies.html" title="ROMANCE">ROMANCE</a>
+  </div>
+</div>
             </div>
 
             <div
               class="dropdown-button"
               onclick="toggleMenu('movies-dropdown')"
             >
-              <div class="movies-button">MOVIES</div>
-              <div class="dropdown-content" id="movies-dropdown">
-                <a href="all-reviews.html" title="ALL MOVIES">ALL MOVIES</a>
-                <a href="latest-reviews.html" title="LATEST MOVIES"
-                  >LATEST MOVIES</a
-                >
-                <a href="oldest-reviews.html" title="OLDEST MOVIES"
-                  >OLDEST MOVIES</a
-                >
-              </div>
+              <!-- <div class="movies-button">MOVIES</div> -->
+<div class="dropdown-button" data-dropdown="movies-dropdown">
+  <div class="movies-button">MOVIES</div>
+  <div class="dropdown-content" id="movies-dropdown">
+    <a href="all-reviews.html" title="ALL MOVIES">ALL MOVIES</a>
+    <a href="latest-reviews.html" title="LATEST MOVIES">LATEST MOVIES</a>
+    <a href="oldest-reviews.html" title="OLDEST MOVIES">OLDEST MOVIES</a>
+  </div>
+</div>
             </div>
 
             <a href="AboutUs.html" title="ABOUT">
@@ -173,6 +171,8 @@
           </div>
         </div>
       </div>
+
+
       <!-- ivan head ends here -->
 
       <!-- content starts here -->

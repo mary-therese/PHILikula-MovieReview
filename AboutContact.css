@@ -34,7 +34,7 @@ h1,h2 {
   color: rgba(255, 255, 255, 0.95);
   font-weight: 700;
   font-family: Amaranth, var(--default-font-family);
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 h2{
   color: #fbbc3f;
@@ -47,7 +47,7 @@ p {
   font-family: Montserrat, var(--default-font-family);
   font-weight: 700;
   line-height: 30px;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 .logo2 {
@@ -85,7 +85,7 @@ p {
 
 /* contact part */
 .icon3 {
-  color: #f3f3e0;
+  color: #e0e0e0;
   font-size: 40px;
 }
 .contain-all {
@@ -103,7 +103,7 @@ p {
 .contactus {
   font-size: 4rem;
   margin-bottom: 2rem;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 .logo3 {
@@ -116,7 +116,7 @@ p {
 .welcome-text {
   font-size: 1.2rem;
   margin-bottom: 3rem;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 
 .contact-info2 {
@@ -149,7 +149,7 @@ em {
 }
 
 .contact-item span {
-  color: #f3f3e0;
+  color: #e0e0e0;
 
   /* added itong baba */
   font-size: 1rem; 
@@ -157,7 +157,7 @@ em {
 
 .contact-item em {
   font-style: italic;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 #project-team {
   color: #fbbc3f !important;

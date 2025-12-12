@@ -20,14 +20,14 @@ body {
     padding-left: 50px;
     padding-top: 10px;
     padding-bottom: 10px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     font-family: 'Inter', Helvetica;
     font-size: 25px;
     font-style: normal;
     font-weight: bold;
     display: flex;
     align-items: center;
-    outline: 1px solid #F3F3E0;
+    outline: 1px solid #e0e0e0;
     margin-top: 20px;
     transition: transform 0.2s;
     cursor: pointer;
@@ -93,7 +93,7 @@ body {
     font-weight: bold;
     margin-left: 30px;    
     max-width: 400px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-top: -8px;
     cursor: pointer;
@@ -103,7 +103,7 @@ body {
     font-family: 'Montserrat';
     font-size: 15px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     margin-left: 35px; 
     margin-top: 5px;
     text-wrap: wrap;
@@ -114,7 +114,7 @@ body {
     font-family: 'Montserrat';
     font-size: 20px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-left: 35px; 
     margin-top: 20px;
@@ -132,7 +132,7 @@ body {
     padding-right: 60px;
     padding-top: 5px;
     padding-bottom: 5px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     font-family: 'Montserrat';
     font-size: 25px;
     font-style: normal;
@@ -161,7 +161,7 @@ body {
     font-weight: bold;
     margin-left: 30px;    
     max-width: 400px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     cursor: pointer;
     margin-top: -4px;
@@ -171,7 +171,7 @@ body {
     font-family: 'Montserrat';
     font-size: 15px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     margin-left: 35px; 
     margin-top: 5px;
     text-wrap: wrap;
@@ -182,7 +182,7 @@ body {
     font-family: 'Montserrat';
     font-size: 20px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-left: 35px; 
      margin-top: 20px;
@@ -201,7 +201,7 @@ body {
     font-weight: bold;
     margin-left: 30px;    
     max-width: 400px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-top: -8px;
     cursor: pointer;
@@ -211,7 +211,7 @@ body {
     font-family: 'Montserrat';
     font-size: 15px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     margin-left: 35px; 
     margin-top: 5px;
     text-wrap: wrap;
@@ -222,7 +222,7 @@ body {
     font-family: 'Montserrat';
     font-size: 20px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-left: 35px; 
      margin-top: 20px;
@@ -241,7 +241,7 @@ body {
     font-weight: bold;
     margin-left: 30px;    
     max-width: 400px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     cursor: pointer;
     margin-top: -10px;
@@ -251,7 +251,7 @@ body {
     font-family: 'Montserrat';
     font-size: 15px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     margin-left: 35px; 
     margin-top: 5px;
     text-wrap: wrap;
@@ -262,7 +262,7 @@ body {
     font-family: 'Montserrat';
     font-size: 20px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-left: 35px; 
      margin-top: 20px;
@@ -281,7 +281,7 @@ body {
     font-weight: bold;
     margin-left: 30px;    
     max-width: 400px;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     cursor: pointer;
     margin-top: -15px;
@@ -291,7 +291,7 @@ body {
     font-family: 'Montserrat';
     font-size: 15px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     margin-left: 35px; 
     margin-top: 5px;
     text-wrap: wrap;
@@ -302,7 +302,7 @@ body {
     font-family: 'Montserrat';
     font-size: 20px;
     font-weight: normal;
-    color: #F3F3E0;
+    color: #e0e0e0;
     text-wrap: nowrap;
     margin-left: 35px; 
      margin-top: 20px;

@@ -59,12 +59,8 @@
     <link rel="stylesheet" href="perMoviecopy.css" />
     <link rel="stylesheet" href="PHILhome.css" />
 
-
-        <link rel="stylesheet" href="movie-search.css">
+    <link rel="stylesheet" href="movie-search.css" />
     <script defer src="movie-search.js"></script>
-
-
-
   </head>
   <body>
     <!-- main from ivan starts here-->
@@ -211,7 +207,7 @@
                     his own countrymen as he fights for freedom during the
                     Philippine-American War.
                   </p>
-                  <a href="LunaRevs.html" class="read-review">READ REVIEW</a>
+                  <a href="LunaRevs.php" class="read-review">READ REVIEW</a>
                 </div>
                 <div class="movie-poster">
                   <img
@@ -468,41 +464,42 @@
         </div>
       </div>
 
+      <!-- added search movie section using omdb api     -->
+      <section id="ms-container">
+        <h2 id="ms-title">Looking for movies beyond this website’s reviews?</h2>
 
-<!-- added search movie section using omdb api     -->
-<section id="ms-container">
-    <h2 id="ms-title">Looking for movies beyond this website’s reviews?</h2>
+        <div class="ms-search-bar">
+          <input type="text" id="ms-input" placeholder="Enter movie title" />
+          <button id="ms-button">Search</button>
+        </div>
 
-    <div class="ms-search-bar">
-        <input type="text" id="ms-input" placeholder="Enter movie title">
-        <button id="ms-button">Search</button>
-    </div>
+        <div id="ms-result" class="ms-card">
+          <img id="ms-poster" src="" alt="Movie Poster" />
 
-    <div id="ms-result" class="ms-card">
-        <img id="ms-poster" src="" alt="Movie Poster">
-        
-        <div class="ms-info">
+          <div class="ms-info">
             <h3 id="ms-movie-title"></h3>
             <p><strong>Released:</strong> <span id="ms-released"></span></p>
             <p><strong>Genre:</strong> <span id="ms-genre"></span></p>
             <p><strong>Actors:</strong> <span id="ms-actors"></span></p>
-            <br>
+            <br />
             <p><strong>Plot:</strong> <span id="ms-plot"></span></p>
-            <br>
+            <br />
             <p><strong>Ratings:</strong> <span id="ms-ratings"></span></p>
+          </div>
         </div>
-    </div>
-
-</section>
-<br><br>
-
+      </section>
+      <br /><br />
 
       <!-- footer starts here -->
       <div class="footer-container">
         <div class="footer-top">
-          <i
-            >PHILikula is a movie review platform. We do not host or stream
-            movies.</i
+          <p
+            >PHILikula celebrates Filipino cinema, featuring a curated
+            collection of 30 films across action, comedy, drama, history,
+            horror, and romance. We aim to uplift local stories and connect
+            audiences with the heart, culture, and spirit of the Philippines.
+            PHILikula is a movie review platform; we do not host or stream
+            movies.</p
           >
         </div>
 
@@ -511,7 +508,11 @@
 
           <div class="social-media">
             <div class="fb-button">
-              <a href="https://www.facebook.com/profile.php?id=61569535033596" target="_blank" title="Follow @Philukula on Facebook">
+              <a
+                href="https://www.facebook.com/profile.php?id=61569535033596"
+                target="_blank"
+                title="Follow @Philukula on Facebook"
+              >
                 <img
                   src="PHILIKULAPHOTOS/fb-icon.png"
                   alt="FACEBOOK"
@@ -521,7 +522,11 @@
             </div>
 
             <div class="insta-button">
-              <a href="https://www.instagram.com/philikula000/" target="_blank" title="Follow @Philukula on Instagram">
+              <a
+                href="https://www.instagram.com/philikula000/"
+                target="_blank"
+                title="Follow @Philukula on Instagram"
+              >
                 <img
                   src="PHILIKULAPHOTOS/instanicon.png"
                   alt="INSTAGRAM"
@@ -531,7 +536,11 @@
             </div>
 
             <div class="twitter-button">
-              <a href="https://x.com/PHILikula000" target="_blank" title="Follow @Philukula on Twitter">
+              <a
+                href="https://x.com/PHILikula000"
+                target="_blank"
+                title="Follow @Philukula on Twitter"
+              >
                 <img
                   src="PHILIKULAPHOTOS/twiticon.png"
                   alt="TWITTER"
@@ -541,7 +550,10 @@
             </div>
 
             <div class="youtube-button">
-              <a href="https://www.youtube.com/channel/UCdBV9LTXTlPGjRaxHCYB9Qg" title="Follow @Philukula on Youtube">
+              <a
+                href="https://www.youtube.com/channel/UCdBV9LTXTlPGjRaxHCYB9Qg"
+                title="Follow @Philukula on Youtube"
+              >
                 <img
                   src="PHILIKULAPHOTOS/yticon.png"
                   alt="YOUTUBE"
@@ -551,7 +563,6 @@
             </div>
           </div>
         </div>
-        
 
         <div class="footer-info">
           Content © 2024 PHILikula. Some rights reserved. Linked content remains
@@ -560,13 +571,8 @@
       </div>
 
       <!-- footer ends here -->
-       
     </div>
     <script src="script.js"></script>
     <script src="burger.js"></script>
-
-
-
-
   </body>
 </html>

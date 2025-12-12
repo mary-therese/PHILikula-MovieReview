@@ -5,7 +5,7 @@
     "Source Han Sans CN", sans-serif;
 }
 .genre-title {
-  color: #f3f3e0;
+  color: #e0e0e0;
   width: 600px;
   height: 70px;
   background-color: black;
@@ -18,14 +18,14 @@
   font-size: 30px;
   font-weight: 700;
   line-height: 30px;
-  color: #f3f3e0;
-  border: 2px solid #f3f3e0;
+  color: #e0e0e0;
+  border: 2px solid #e0e0e0;
 }
 .content-container {
   display: flex;
   padding-top: 20px;
   padding-bottom: 20px;
-  background-color: #f3f3e0;
+  background-color: #e0e0e0;
   width: 85%;
   align-items: center;
   justify-content: center;
@@ -96,7 +96,7 @@
   margin-top: 30px;
   padding: 10px 50px;
   background-color: #b8001f;
-  color: #f3f3e0;
+  color: #e0e0e0;
   border: none;
   border-radius: 50px;
   cursor: pointer;
@@ -114,7 +114,7 @@
 }
 .watch-trailer-btn a {
   text-decoration: none;
-  color: #f3f3e0;
+  color: #e0e0e0;
 }
 .watch-trailer-btn a:hover {
   text-decoration: none;
@@ -252,8 +252,8 @@
     font-size: 15px;
     font-weight: 700;
     line-height: 30px;
-    color: #f3f3e0;
-    border: 2px solid #f3f3e0;
+    color: #e0e0e0;
+    border: 2px solid #e0e0e0;
   }
   .content {
     flex-direction: column;
@@ -266,7 +266,7 @@
   .content-container {
     padding-top: 20px;
     padding-bottom: 20px;
-    background-color: #f3f3e0;
+    background-color: #e0e0e0;
     width: 90%;
     align-items: center;
     justify-content: center;
@@ -333,7 +333,7 @@
     margin-top: 20px;
     padding: 10px 50px;
     background-color: #b8001f;
-    color: #f3f3e0;
+    color: #e0e0e0;
     border: none;
     border-radius: 50px;
     cursor: pointer;
