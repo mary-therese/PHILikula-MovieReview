@@ -28,6 +28,17 @@ CREATE TABLE IF NOT EXISTS audience_reviews (
     FOREIGN KEY (movie_id) REFERENCES movies(movie_id) ON DELETE CASCADE
 );
 
+
+CREATE TABLE IF NOT EXISTS admins (
+    admin_id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(100) NOT NULL
+);
+
+INSERT INTO admins (username, password)
+VALUES ('admin', 'admin123');
+
+
 INSERT INTO movies (title, year) VALUES
 ('HELLO, LOVE, AGAIN', 2024),
 ('OUTSIDE', 2024),
