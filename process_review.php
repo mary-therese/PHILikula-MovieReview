@@ -7,7 +7,7 @@ if (!isset($_SESSION["admin_logged_in"])) {
 include 'db.php';
 
 //critic or audience
-$type = $_REQUEST['type']; 
+$type = $_REQUEST['type'];
 $action = $_REQUEST['action'];
 
 $movie_id = intval($_REQUEST['movie_id']);
@@ -46,7 +46,7 @@ if ($action == "add") {
 }
 
 
-// Redirect back to admin page for the movie
+// Redirect back to admin page 
 header("Location: admin.php?movie_id=$movie_id");
 exit();
 ?>

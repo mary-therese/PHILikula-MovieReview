@@ -9,7 +9,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $username = $_POST["username"];
     $password = $_POST["password"];
 
-    // Fetch admin from database
+    // Fetch  from database
     $stmt = $conn->prepare("SELECT * FROM admins WHERE username = ? AND password = ? LIMIT 1");
     $stmt->bind_param("ss", $username, $password);
     $stmt->execute();
@@ -51,19 +51,21 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 90vh;
     margin: 0;
     padding: 20px;
+    
 }
 
 .login-container {
     background: #1a1a1a;
-    padding: 30px 5%;
-    border-radius: 55px;
+    padding: 40px 5%;
+    border-radius: 40px;
     border: 1px solid #e0e0e0;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
     width: 350px;
     max-width: 95%; 
+    
 }
 
 h2 {
@@ -78,7 +80,7 @@ input[type=password] {
     width: 100%;
     padding: 4%;
     margin: 2% 0;
-    border-radius: 25px;
+    border-radius: 10px;
     border: 1px solid #ccc;
     font-size: 16px;
     background: linear-gradient(145deg, #e0e0e0, #fff);

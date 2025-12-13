@@ -386,7 +386,7 @@ $audience_result = $audience_stmt->get_result();
                                 </tr>
                             </thead>
                             <tbody>
-                                <?php if ($critics_result->num_rows > 0): ?>
+                                <?php if ($audience_result->num_rows > 0): ?>
                                     <?php while ($row = $audience_result->fetch_assoc()): ?>
                                         <tr>
                                             <td><?= htmlspecialchars($row['audience_name']) ?></td>
