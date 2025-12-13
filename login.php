@@ -51,10 +51,10 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 90vh;
-    margin: 0;
+    height: 75vh;
+    margin: 5%;
     padding: 20px;
-    
+    flex-direction: column;
 }
 
 .login-container {
@@ -121,10 +121,9 @@ button:hover {
 }
 
 img {
-    display: block;
-    margin: 15px auto;
-    width: 30%;
-    max-width: 100px;
+
+    width: 20%;
+    margin-bottom: 2%;
 }
 
 .buttons {
@@ -153,8 +152,7 @@ width: 92%;
     }
 
     img {
-        width: 40%;
-        max-width: 110px;
+        width: 70%;
     }
 
     .buttons {
@@ -173,8 +171,9 @@ width: 92%;
 </head>
 
 <body>
+    <img src="assets\PHILIKULA.png" alt="">
     <div class="login-container">
-        <img src="assets\icons\profile (1).png" alt="">
+        
         <h2>Admin Login</h2>
         <form method="POST" action="">
             <input type="text" name="username" placeholder="Username" required>

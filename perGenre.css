@@ -53,7 +53,7 @@
   color: #b8001f;
 }
 .poster-container {
-  width: 258px;
+  width: 20%;;
   height: auto;
 }
 .poster {
@@ -64,7 +64,7 @@
   height: 100%;
 }
 .movie-details {
-  width: 828px;
+  width: 60%;
   text-align: justify;
 }
 .other-details1 {
@@ -200,7 +200,7 @@
     margin-right: 6px;
   }
 
-  .footer-container {
+  /* .footer-container {
     height: 300px;
   }
 
@@ -242,7 +242,7 @@
     gap: 25px;
     margin-top: 10px;
     margin-bottom: 10px;
-  }
+  } */
 
   /* content edit na */
   .genre-title {

@@ -45,7 +45,7 @@ p {
   margin-bottom: 1.5rem;
   color: rgba(255, 255, 255, 0.9);
   font-family: Montserrat, var(--default-font-family);
-  font-weight: 700;
+  /* font-weight: 700; */
   line-height: 30px;
   color: #e0e0e0;
 }
@@ -72,6 +72,7 @@ p {
   p {
     font-size: 1rem;
     margin-bottom: 1.2rem;
+    line-height: normal;
   }
 
   .logo2 {

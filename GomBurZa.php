@@ -303,7 +303,7 @@
           include 'db.php';
           $movie_id = 5;
 
-          $stmt = $conn->prepare("SELECT * FROM top_critic_reviews WHERE movie_id=? ORDER BY created_at DESC");
+          $stmt = $conn->prepare("SELECT * FROM top_critic_reviews WHERE movie_id=? ORDER BY created_at ASC");
           $stmt->bind_param("i", $movie_id);
           $stmt->execute();
           $result = $stmt->get_result();
@@ -372,7 +372,7 @@
 
           <?php
           $movie_id = 5;
-          $stmt = $conn->prepare("SELECT * FROM audience_reviews WHERE movie_id=? ORDER BY created_at DESC");
+          $stmt = $conn->prepare("SELECT * FROM audience_reviews WHERE movie_id=? ORDER BY created_at ASC");
           $stmt->bind_param("i", $movie_id);
           $stmt->execute();
           $result = $stmt->get_result();
@@ -401,51 +401,85 @@
     <!-- experimetn sa tab switching -->
 
     <!-- footer starts here -->
-    <div class="footer-container">
-      <div class="footer-top">
-        <i>PHILikula is a movie review platform. We do not host or stream
-          movies.</i>
-      </div>
+      <div class="footer-container">
+        <div class="footer-top">
+          <p
+            >PHILikula celebrates Filipino cinema, featuring a curated
+            collection of 30 films across action, comedy, drama, history,
+            horror, and romance. We aim to uplift local stories and connect
+            audiences with the heart, culture, and spirit of the Philippines.
+            PHILikula is a movie review platform; we do not host or stream
+            movies.</p
+          >
+        </div>
 
-      <div class="contact-footer">
-        <div class="contact-button-footer">FOLLOW US</div>
+        <div class="contact-footer">
+          <div class="contact-button-footer">FOLLOW US</div>
 
-        <div class="social-media">
-          <div class="fb-button">
-            <a href="https://www.facebook.com/profile.php?id=61569535033596" target="_blank"
-              title="Follow @Philukula on Facebook">
-              <img src="PHILIKULAPHOTOS/fb-icon.png" alt="FACEBOOK" class="social-png" />
-            </a>
-          </div>
+          <div class="social-media">
+            <div class="fb-button">
+              <a
+                href="https://www.facebook.com/profile.php?id=61569535033596"
+                target="_blank"
+                title="Follow @Philukula on Facebook"
+              >
+                <img
+                  src="PHILIKULAPHOTOS\fb-icon1.png"
+                  alt="FACEBOOK"
+                  class="social-png"
+                />
+              </a>
+            </div>
 
-          <div class="insta-button">
-            <a href="https://www.instagram.com/philikula000/" target="_blank" title="Follow @Philukula on Instagram">
-              <img src="PHILIKULAPHOTOS/instanicon.png" alt="INSTAGRAM" class="social-png" />
-            </a>
-          </div>
+            <div class="insta-button">
+              <a
+                href="https://www.instagram.com/philikula000/"
+                target="_blank"
+                title="Follow @Philukula on Instagram"
+              >
+                <img
+                  src="PHILIKULAPHOTOS/instanicon1.png"
+                  alt="INSTAGRAM"
+                  class="social-png"
+                />
+              </a>
+            </div>
 
-          <div class="twitter-button">
-            <a href="https://x.com/PHILikula000" target="_blank" title="Follow @Philukula on Twitter">
-              <img src="PHILIKULAPHOTOS/twiticon.png" alt="TWITTER" class="social-png" />
-            </a>
-          </div>
+            <div class="twitter-button">
+              <a
+                href="https://x.com/PHILikula000"
+                target="_blank"
+                title="Follow @Philukula on Twitter"
+              >
+                <img
+                  src="PHILIKULAPHOTOS/twiticon1.png"
+                  alt="TWITTER"
+                  class="social-png"
+                />
+              </a>
+            </div>
 
-          <!-- </a> -->
-
-          <div class="youtube-button">
-            <a href="https://www.youtube.com/channel/UCdBV9LTXTlPGjRaxHCYB9Qg" title="Follow @Philukula on Youtube">
-              <img src="PHILIKULAPHOTOS/yticon.png" alt="YOUTUBE" class="social-png" />
-            </a>
+            <div class="youtube-button">
+              <a
+                href="https://www.youtube.com/channel/UCdBV9LTXTlPGjRaxHCYB9Qg"
+                target="_blank"
+                title="Follow @Philukula on Youtube"
+              >
+                <img
+                  src="PHILIKULAPHOTOS/yticon1.png"
+                  alt="YOUTUBE"
+                  class="social-png"
+                />
+              </a>
+            </div>
           </div>
         </div>
-      </div>
 
-      <div class="footer-info">
-        Content © 2024 PHILikula. Some rights reserved. Linked content remains
-        the property of its respective owners.
+        <div class="footer-info">
+          Content © 2024 PHILikula. Some rights reserved. Linked content remains
+          the property of its respective owners.
+        </div>
       </div>
-    </div>
-
     <!-- footer ends here -->
   </div>
   <script src="burger.js"></script>
