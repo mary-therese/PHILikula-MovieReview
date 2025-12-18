@@ -11,7 +11,7 @@ if (!isset($_SESSION["admin_logged_in"])) {
 }
 include 'db.php';
 
-// Handle selected movie
+//handle selected movie
 $selected_movie_id = isset($_GET['movie_id']) ? intval($_GET['movie_id']) : 1;
 
 $movies_result = $conn->query("SELECT * FROM movies ORDER BY title ASC");
@@ -129,7 +129,7 @@ $audience_result = $audience_stmt->get_result();
         }
 
         .table-wrapper {
-            height: 250px;
+            height: 550px;
             overflow-y: auto;
             overflow-x: auto;
             -webkit-overflow-scrolling: touch;
@@ -276,6 +276,22 @@ $audience_result = $audience_stmt->get_result();
                 <div id="critics" class="tabcontent" style="display:block;">
                     <!-- <h2>Top Critic Reviews</h2> -->
 
+
+                    <h3>Add New Critic Review</h3>
+                    <form method="POST" action="process_review.php">
+                        <input type="hidden" name="type" value="critic">
+                        <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
+                        <div class="inputNew">
+                            <input type="text" name="critic_name" placeholder="Critic Name" required>
+                            <input type="text" name="editorial_company" placeholder="Editorial Company">
+                        </div>
+                        <textarea name="review_text" placeholder="Review Text" required></textarea>
+                        <input type="url" name="review_link" placeholder="Review Link">
+                        <button type="submit" name="action" value="add">Add Review</button>
+                    </form>
+
+<br>
+                <h2>Critic Reviews</h2>
                     <div class="table-wrapper">
                         <table class="reviews-table">
                             <thead>
@@ -358,23 +374,38 @@ $audience_result = $audience_stmt->get_result();
 
 
                     <br>
-                    <h3>Add New Critic Review</h3>
-                    <form method="POST" action="process_review.php">
-                        <input type="hidden" name="type" value="critic">
-                        <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
-                        <div class="inputNew">
-                            <input type="text" name="critic_name" placeholder="Critic Name" required>
-                            <input type="text" name="editorial_company" placeholder="Editorial Company">
-                        </div>
-                        <textarea name="review_text" placeholder="Review Text" required></textarea>
-                        <input type="url" name="review_link" placeholder="Review Link">
-                        <button type="submit" name="action" value="add">Add Review</button>
-                    </form>
+
                 </div>
 
                 <!-- Audience Tab -->
                 <div id="audience" class="tabcontent">
                     <!-- <h2>Audience Reviews</h2> -->
+
+
+
+
+                    <h3>Add New Audience Review</h3>
+                    <form method="POST" action="process_review.php">
+                        <input type="hidden" name="type" value="audience">
+                        <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
+                        <div class="inputNew">
+                            <input type="text" name="audience_name" placeholder="Audience Name" required>
+                            <select name="rating" required>
+                                <option class="option-movie" value="">Rating</option>
+                                <option class="option-movie" value="1">1 Star</option>
+                                <option class="option-movie" value="2">2 Stars</option>
+                                <option class="option-movie" value="3">3 Stars</option>
+                                <option class="option-movie" value="4">4 Stars</option>
+                                <option class="option-movie" value="5">5 Stars</option>
+                            </select>
+                        </div>
+                        <textarea name="review_text" placeholder="Review Text" required></textarea>
+                        <button type="submit" name="action" value="add">Add Review</button>
+                    </form>
+
+                                    <br>
+                  <h2>Audience Reviews</h2>
+
                     <div class="table-wrapper">
                         <table class="reviews-table">
                             <thead>
@@ -446,24 +477,7 @@ $audience_result = $audience_stmt->get_result();
 
 
                     <br>
-                    <h3>Add New Audience Review</h3>
-                    <form method="POST" action="process_review.php">
-                        <input type="hidden" name="type" value="audience">
-                        <input type="hidden" name="movie_id" value="<?= $selected_movie_id ?>">
-                        <div class="inputNew">
-                            <input type="text" name="audience_name" placeholder="Audience Name" required>
-                            <select name="rating" required>
-                                <option class="option-movie" value="">Rating</option>
-                                <option class="option-movie" value="1">1 Star</option>
-                                <option class="option-movie" value="2">2 Stars</option>
-                                <option class="option-movie" value="3">3 Stars</option>
-                                <option class="option-movie" value="4">4 Stars</option>
-                                <option class="option-movie" value="5">5 Stars</option>
-                            </select>
-                        </div>
-                        <textarea name="review_text" placeholder="Review Text" required></textarea>
-                        <button type="submit" name="action" value="add">Add Review</button>
-                    </form>
+
                 </div>
             </div>
         </div>
